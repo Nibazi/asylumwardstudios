@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asylum Ward Studios | Independent Game Developer</title>
+  <meta name="description" content="Asylum Ward Studios is an independent game developer in North Carolina. Our next game will be announced in 2027.">
+  <link rel="canonical" href="https://www.asylumwardstudios.com/">
+  <meta name="theme-color" content="#0E0E0E">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Asylum Ward Studios">
+  <meta property="og:url" content="https://www.asylumwardstudios.com/">
+  <meta property="og:title" content="Asylum Ward Studios">
+  <meta property="og:description" content="Independent game developer in North Carolina.">
+  <meta property="og:image" content="https://www.asylumwardstudios.com/img/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Asylum Ward Studios logo beside a dark hallway with a red arched door at the end">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@AsylumWStudios">
+
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="img/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preload" href="fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <noscript><style>.hall { background: #0E0E0E url('img/hallway.jpg') 68% 50% / cover no-repeat; }</style></noscript>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Asylum Ward Studios",
+    "alternateName": "Asylum Ward",
+    "legalName": "Asylum Ward Studios LLC",
+    "url": "https://www.asylumwardstudios.com/",
+    "logo": "https://www.asylumwardstudios.com/AsylumWardLogo.png",
+    "description": "Independent game developer in North Carolina.",
+    "address": { "@type": "PostalAddress", "addressRegion": "NC", "addressCountry": "US" },
+    "sameAs": [
+      "https://x.com/AsylumWStudios",
+      "https://www.instagram.com/AsylumWardStudios",
+      "https://www.youtube.com/@AsylumWardStudios",
+      "https://www.tiktok.com/@AsylumWardStudios",
+      "https://store.steampowered.com/curator/45961040-Asylum-Ward-Studios/"
+    ]
+  }
+  </script>
+  <script>
+    /* The door plays once per visit, never for people who ask for less motion or who follow a link into the page. */
+    (function (d) {
+      d.classList.add('js');
+      try {
+        if (!sessionStorage.getItem('aw-arrived') && !location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('arriving');
+      } catch (e) {}
+    })(document.documentElement);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="intro" aria-hidden="true">
+    <div class="mark">
+      <img class="house" src="img/emblem-disc.svg" alt="" width="380" height="380">
+      <svg class="lamp" viewBox="-12.5 -30 764 764">
+        <defs>
+          <radialGradient id="lg" gradientUnits="userSpaceOnUse" cx="371" cy="537" r="110" gradientTransform="translate(371 537) scale(1.25 1) translate(-371 -537)">
+            <stop offset="0" stop-color="#f00" stop-opacity=".85"/><stop offset=".15" stop-color="#f00" stop-opacity=".55"/><stop offset=".34" stop-color="#f00" stop-opacity=".3"/><stop offset=".55" stop-color="#f00" stop-opacity=".16"/><stop offset="1" stop-color="#f00" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="ld" gradientUnits="userSpaceOnUse" cx="371" cy="538" r="95" gradientTransform="translate(371 538) scale(.62 1) translate(-371 -538)">
+            <stop offset="0" stop-color="#f00"/><stop offset=".25" stop-color="#f00" stop-opacity=".97"/><stop offset=".5" stop-color="#f00" stop-opacity=".62"/><stop offset=".75" stop-color="#f00" stop-opacity=".28"/><stop offset="1" stop-color="#f00" stop-opacity=".1"/>
+          </radialGradient>
+        </defs>
+        <ellipse cx="371" cy="537" rx="137.5" ry="110" fill="url(#lg)"/>
+        <path d="M333.5 537V455C333.5 432 352 418 371 413.5C390 418 407.5 432 407.5 455V537Z" fill="url(#ld)"/>
+        <path d="M333.5 537V455C333.5 432 352 418 371 413.5C390 418 407.5 432 407.5 455V537" fill="none" stroke="#F20407" stroke-width="5.8" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </div>
+
+  <header class="top" id="top">
+    <a class="logo" href="#main" aria-label="Asylum Ward Studios, home"><img class="disc" src="img/emblem-disc.svg" alt="" width="60" height="60"><img class="word" src="img/wordmark.svg" alt="" width="229" height="42"></a>
+    <nav aria-label="Main">
+      <a href="#studio">Studio</a>
+      <a href="#games">Games</a>
+      <a href="#contact" class="keep">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="walk" id="walk">
+      <div class="hall" id="hall" aria-hidden="true"><canvas id="hallway"></canvas><i class="grain"></i></div>
+
+      <section class="stop first" id="home">
+        <div class="hold">
+        <h1>Asylum Ward <span>Studios</span></h1>
+        <hr class="rule">
+        <p>Asylum Ward is an independent game developer in North Carolina.</p>
+        <p class="when">New game announcing in 2027</p>
+        <a class="btn" href="#studio">Come in</a>
+        </div>
+      </section>
+
+      <section class="stop far" id="studio">
+        <div class="hold">
+        <h2>The studio</h2>
+        <p>We're a small, independent studio making games for PC.</p>
+        <p>We build our own technology too, including the engine our current game runs on.</p>
+        </div>
+      </section>
+
+      <section class="stop last" id="games">
+        <div class="hold">
+        <h2>What we're working on</h2>
+        <ul class="work">
+          <li>
+            <h3>Unannounced game</h3>
+            <p class="when">Announcing in 2027</p>
+            <p>Our next game. We'll post the details here, with a page where you can follow it, when it's announced.</p>
+          </li>
+          <li>
+            <h3>Our game engine</h3>
+            <p class="when">In development</p>
+            <p>The engine our game runs on. We plan to release it as a download for other developers.</p>
+          </li>
+        </ul>
+        </div>
+      </section>
+    </div>
+
+    <section class="desk" id="contact">
+      <div class="cols">
+        <div>
+          <h2>Front desk</h2>
+          <p class="lead">For press, business, and questions about our games.</p>
+          <ul class="notes">
+            <li><h3>Press and creators</h3><p>Tell us your outlet or channel, and your deadline if you have one.</p></li>
+            <li><h3>Looking for work</h3><p>We aren't hiring or taking on contractors. If that changes, the opening will be posted on this page.</p></li>
+            <li id="mail" hidden><h3>Rather use email?</h3><button class="link" type="button" id="showMail">Show the address</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <form id="form" action="https://formspree.io/f/xvzaqpbn" method="POST">
+            <div>
+              <label for="topic">What is this about?</label>
+              <select id="topic" name="topic" required>
+                <option value="">Choose one</option>
+                <option>Press or creator</option>
+                <option>Business</option>
+                <option>A question about a game</option>
+                <option value="Work">Looking for work, or offering a service</option>
+                <option>Something else</option>
+              </select>
+              <p class="err" id="topic-err">Choose the closest one.</p>
+            </div>
+            <p class="closed" id="closed" role="status" hidden>We aren't hiring or taking on contractors, so there's nothing to send right now. Openings will be posted on this page first.</p>
+            <div class="pair">
+              <div>
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err">
+                <p class="err" id="name-err">Enter your name.</p>
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err">
+                <p class="err" id="email-err">Enter an address we can reply to, like name@example.com.</p>
+              </div>
+            </div>
+            <div>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required aria-describedby="message-err"></textarea>
+              <p class="err" id="message-err">Write a message before sending.</p>
+            </div>
+            <input type="hidden" name="_subject" id="subject" value="Website message">
+            <div class="quiet" aria-hidden="true"><label for="gotcha">Leave this empty</label><input id="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+            <div class="send">
+              <button class="btn" type="submit" id="send">Send</button>
+              <p class="status" id="status" role="status"></p>
+            </div>
+            <p class="small">We use your name and email only to answer you. The form is delivered by Formspree.</p>
+          </form>
+          <div class="done" id="done" tabindex="-1" hidden>
+            <h2>Received</h2>
+            <p>Your message is at the desk. If it needs an answer, we'll write back to the address you gave.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a class="logo" href="#main" aria-label="Asylum Ward Studios, back to the top"><img class="disc" src="img/emblem-disc.svg" alt="" width="96" height="96"><img class="word" src="img/wordmark.svg" alt="" width="338" height="62"></a>
+    <ul>
+      <li><a href="https://x.com/AsylumWStudios" rel="me noopener">X</a></li>
+      <li><a href="https://www.instagram.com/AsylumWardStudios" rel="me noopener">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@AsylumWardStudios" rel="me noopener">YouTube</a></li>
+      <li><a href="https://www.tiktok.com/@AsylumWardStudios" rel="me noopener">TikTok</a></li>
+      <li><a href="https://store.steampowered.com/curator/45961040-Asylum-Ward-Studios/" rel="me noopener">Steam</a></li>
+    </ul>
+    <p class="legal">&copy; <span id="year">2026</span> Asylum Ward Studios LLC</p>
+  </footer>
+
+  <script src="js/hallway.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
